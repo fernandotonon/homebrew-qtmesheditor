@@ -1,6 +1,6 @@
 cask "qtmesheditor" do
-  version "4.0.0"
-  sha256 "dae52c0214d0382335dad568e57ff4601006adacfebda124c859c106b3cf7fa1"
+  version "4.1.0"
+  sha256 "f14b8ca3937abf27796beea245bb0c9f054656d5f679e952abe582aae6c96aa0"
 
   url "https://github.com/fernandotonon/QtMeshEditor/releases/download/#{version}/QtMeshEditor-#{version}-MacOS.dmg"
   name "QtMesh Editor"
